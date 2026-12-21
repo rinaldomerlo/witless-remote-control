@@ -374,7 +374,7 @@ def main(argv=None) -> int:
         key_labels=KEY_LABELS,
         print_controls_fn=print_controls,
         connected_msg="Fire TV bonded and ready.",
-        disconnected_msg="Re-advertising Fire TV Remote...",
+        disconnected_msg="Re-advertising Witless RCU...",
         exit_msg="Exiting Fire TV remote CLI.",
         debug=args.debug,
     )

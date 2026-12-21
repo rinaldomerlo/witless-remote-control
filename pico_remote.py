@@ -153,7 +153,7 @@ def normalize_mac(mac: str) -> str:
 class BasePicoRemote:
     """Base USB-CDC serial controller for a Raspberry Pi Pico BLE HID remote."""
 
-    DEFAULT_BLE_NAME: str = "Pico BLE Remote"
+    DEFAULT_BLE_NAME: str = "Witless RCU"
     SKETCH_PATH: str = ""
 
     BASE_COMMAND_MAP: Dict[str, str] = {
@@ -508,7 +508,7 @@ class MacFilterMixin:
 class ManhattanAeroRemote(BasePicoRemote):
     """BLE HID remote for Manhattan Aero (TiVo OS) running ``manhattan_aero/ManhattanAeroRemote_pico_*.uf2``."""
 
-    DEFAULT_BLE_NAME: str = "TiVo RCU"
+    DEFAULT_BLE_NAME: str = "Witless RCU"
     SKETCH_PATH: str = "manhattan_aero"
 
     TIVO_EXTRA_COMMANDS: Dict[str, str] = {
@@ -562,7 +562,7 @@ class ManhattanAeroRemote(BasePicoRemote):
 class AndroidTvRemote(MacFilterMixin, BasePicoRemote):
     """Generic Android TV BLE HID remote running ``android_tv/AndroidRemote_pico_*.uf2``."""
 
-    DEFAULT_BLE_NAME: str = "Android TV Remote"
+    DEFAULT_BLE_NAME: str = "Witless RCU"
     SKETCH_PATH: str = "android_tv"
 
     ANDROID_EXTRA_COMMANDS: Dict[str, str] = {
@@ -593,7 +593,7 @@ class FireTvRemote(MacFilterMixin, BasePicoRemote):
     (``fire_tv/FireRemote_pico_*.uf2``). Not intended for Amazon's newer Linux-based Vega OS.
     """
 
-    DEFAULT_BLE_NAME: str = "Fire TV Remote"
+    DEFAULT_BLE_NAME: str = "Witless RCU"
     SKETCH_PATH: str = "fire_tv"
 
     FIRETV_EXTRA_COMMANDS: Dict[str, str] = {

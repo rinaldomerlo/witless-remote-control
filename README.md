@@ -8,9 +8,9 @@ No Arduino IDE or compiling required — just drag and drop the `.uf2` file for 
 
 | Platform | Pico W Firmware (RP2040) | Pico 2 W Firmware (RP2350) | CLI Tool | Advertised BLE Name |
 | --- | --- | --- | --- | --- |
-| **Manhattan Aero (TiVo OS)** | [`manhattan_aero/ManhattanAeroRemote_pico_w.uf2`](manhattan_aero/ManhattanAeroRemote_pico_w.uf2) | [`manhattan_aero/ManhattanAeroRemote_pico_2w.uf2`](manhattan_aero/ManhattanAeroRemote_pico_2w.uf2) | [`manhattan_aero/manhattan_aero_remote_cli.py`](manhattan_aero/manhattan_aero_remote_cli.py) | `TiVo RCU` |
-| **Generic Android TV** | [`android_tv/AndroidRemote_pico_w.uf2`](android_tv/AndroidRemote_pico_w.uf2) | [`android_tv/AndroidRemote_pico_2w.uf2`](android_tv/AndroidRemote_pico_2w.uf2) | [`android_tv/android_remote_cli.py`](android_tv/android_remote_cli.py) | `Android TV Remote` |
-| **Amazon Fire TV (Fire OS only)** | [`fire_tv/FireRemote_pico_w.uf2`](fire_tv/FireRemote_pico_w.uf2) | [`fire_tv/FireRemote_pico_2w.uf2`](fire_tv/FireRemote_pico_2w.uf2) | [`fire_tv/fire_tv_remote_cli.py`](fire_tv/fire_tv_remote_cli.py) | `Fire TV Remote` |
+| **Manhattan Aero (TiVo OS)** | [`manhattan_aero/ManhattanAeroRemote_pico_w.uf2`](manhattan_aero/ManhattanAeroRemote_pico_w.uf2) | [`manhattan_aero/ManhattanAeroRemote_pico_2w.uf2`](manhattan_aero/ManhattanAeroRemote_pico_2w.uf2) | [`manhattan_aero/manhattan_aero_remote_cli.py`](manhattan_aero/manhattan_aero_remote_cli.py) | `Witless RCU` |
+| **Generic Android TV** | [`android_tv/AndroidRemote_pico_w.uf2`](android_tv/AndroidRemote_pico_w.uf2) | [`android_tv/AndroidRemote_pico_2w.uf2`](android_tv/AndroidRemote_pico_2w.uf2) | [`android_tv/android_remote_cli.py`](android_tv/android_remote_cli.py) | `Witless RCU` |
+| **Amazon Fire TV (Fire OS only)** | [`fire_tv/FireRemote_pico_w.uf2`](fire_tv/FireRemote_pico_w.uf2) | [`fire_tv/FireRemote_pico_2w.uf2`](fire_tv/FireRemote_pico_2w.uf2) | [`fire_tv/fire_tv_remote_cli.py`](fire_tv/fire_tv_remote_cli.py) | `Witless RCU` |
 
 > **Fire TV OS compatibility:** The `fire_tv` firmware is built for older **Android-based Fire OS** devices (e.g., Fire TV Cube / older Fire TV Sticks). It is **not** intended for newer Fire TV devices running Amazon's proprietary Linux-based **Vega OS**.
 
@@ -78,10 +78,7 @@ Make sure you pick the `.uf2` file that matches your board:
 ### Pairing
 
 1. Power on the flashed Pico via USB (the onboard LED will blink).
-2. On your target device, open Bluetooth remote/accessory pairing settings and pair with:
-   - **`TiVo RCU`** (Manhattan Aero / TiVo OS)
-   - **`Android TV Remote`** (Generic Android TV)
-   - **`Fire TV Remote`** (Amazon Fire TV — Android-based Fire OS only)
+2. On your target device, open Bluetooth remote/accessory pairing settings and pair with **`Witless RCU`** (all remotes advertise under this name).
 3. Once paired, the LED turns **solid ON**.
 
 ---

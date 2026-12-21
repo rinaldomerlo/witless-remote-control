@@ -19,7 +19,7 @@ Examples:
     # Timed long-press (hold key for 1500 ms):
     python3 manhattan_aero/manhattan_aero_remote_cli.py --hold power 1500
 
-    # Re-trigger TiVo RCU BLE advertising / check health / list keys:
+    # Re-trigger Witless RCU BLE advertising / check health / list keys:
     python3 manhattan_aero/manhattan_aero_remote_cli.py --wake
     python3 manhattan_aero/manhattan_aero_remote_cli.py --health
     python3 manhattan_aero/manhattan_aero_remote_cli.py --list-keys
@@ -151,7 +151,7 @@ def run_interactive(port: str, baud: int = 115200, debug: bool = False) -> int:
         key_labels=KEY_LABELS,
         print_controls_fn=print_controls,
         connected_msg="TiVo OS bonded and ready.",
-        disconnected_msg="Re-advertising TiVo RCU...",
+        disconnected_msg="Re-advertising Witless RCU...",
         exit_msg="Exiting Manhattan remote CLI.",
         debug=debug,
     )
@@ -209,7 +209,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--wake",
         action="store_true",
-        help="Wake TiVo RCU BLE advertising (no-op if already connected)",
+        help="Wake Witless RCU BLE advertising (no-op if already connected)",
     )
     parser.add_argument(
         "--reboot",
