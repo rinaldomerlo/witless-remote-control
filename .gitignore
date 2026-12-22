@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Arduino sketches and local flashing helper
+*.ino
+flash_pico.py
+
