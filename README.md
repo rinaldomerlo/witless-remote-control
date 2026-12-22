@@ -2,7 +2,7 @@
 
 Pre-compiled standalone Bluetooth Low Energy (BLE) remote control firmwares (`.uf2`) and USB serial CLI tools for the **Raspberry Pi Pico W** and **Raspberry Pi Pico 2 W**.
 
-No Arduino IDE or compiling required — just drag and drop the `.uf2` file for your board.
+Just drag and drop the `.uf2` file for your board.
 
 ## Available Remotes
 
